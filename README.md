@@ -156,4 +156,3 @@ It is **not** a clinical diagnostic device.
 ---
 
 **Engineered for high-performance neuromorphic time-series analysis.**
-```
